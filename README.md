@@ -1,1 +1,1 @@
-Página de login básica criada em HTML e framework Tailwind, construção feita com foco na aprendizado.
+Página de login básica criada em HTML e o framework Tailwind, construção feita com foco no meu aprendizado.
